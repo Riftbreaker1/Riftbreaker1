@@ -18,8 +18,5 @@ https://github.com/Riftbreaker1/Craftworks-balatro
  https://github.com/Riftbreaker1/Geobet  
  https://github.com/Riftbreaker1/Simple-PassTrack
 
-- Flash game solver   
-https://github.com/Riftbreaker1/Nitrotype-hacker
-
 maybe one day ill push to git.
 prolly not tho. lol
